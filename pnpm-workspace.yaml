@@ -33,7 +33,7 @@ catalog:
   vitest: ^5.1.1
   '@vitest/coverage-v8': ^5.1.1
   '@vitest/ui': ^5.1.1
-  '@vitejs/plugin-react-swc': ^4.3.1
+  '@vitejs/plugin-react-swc': ^4.3.3
   jsdom: ^31.0.1
 
   # 테스팅 라이브러리
