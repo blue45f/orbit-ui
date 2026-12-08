@@ -19,6 +19,9 @@ const config: StorybookConfig = {
     getAbsolutePath('@storybook/addon-docs'),
   ],
   framework: getAbsolutePath('@storybook/react-vite'),
+  typescript: {
+    docgenSpecifier: 'typescript-docgen',
+  },
   docs: {},
   viteFinal: async (viteConfig) =>
     mergeConfig(viteConfig, {
