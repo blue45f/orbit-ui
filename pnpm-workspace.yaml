@@ -34,13 +34,13 @@ catalog:
   '@vitest/coverage-v8': ^5.1.2
   '@vitest/ui': ^5.1.2
   '@vitejs/plugin-react-swc': ^4.3.3
-  jsdom: ^31.0.1
+  jsdom: ^31.1.0
 
   # 테스팅 라이브러리
   '@testing-library/dom': ^10.4.2
   '@testing-library/jest-dom': ^8.0.0
   '@testing-library/react': ^16.3.3
-  '@testing-library/user-event': ^14.6.14
+  '@testing-library/user-event': ^14.6.15
   # 접근성 단언 (Vitest 단위 테스트용)
   axe-core: ^4.12.0
 
