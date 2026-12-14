@@ -106,7 +106,7 @@
     "autoprefixer": "^10.5.2",
     "axe-core": "catalog:",
     "jsdom": "catalog:",
-    "postcss": "^8.5.16",
+    "postcss": "^8.5.34",
     "react": "catalog:",
     "react-dom": "catalog:",
     "storybook": "^11.0.2",
