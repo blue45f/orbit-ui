@@ -4,6 +4,11 @@
   "type": "module",
   "description": "Orbit UI 아이콘 컴포넌트",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blue45f/orbit-ui.git",
+    "directory": "packages/icons"
+  },
   "files": [
     "dist"
   ],
