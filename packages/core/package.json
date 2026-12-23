@@ -4,6 +4,11 @@
   "type": "module",
   "description": "Orbit UI Core 컴포넌트 - 스타일 미적용 기능 컴포넌트",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blue45f/orbit-ui.git",
+    "directory": "packages/core"
+  },
   "files": [
     "dist"
   ],
