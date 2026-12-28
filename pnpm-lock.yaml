@@ -37,8 +37,8 @@ catalogs:
       specifier: ^5.1.2
       version: 5.1.2
     axe-core:
-      specifier: ^4.12.0
-      version: 4.12.0
+      specifier: ^4.14.1
+      version: 4.14.1
     jsdom:
       specifier: ^31.3.0
       version: 31.3.0
@@ -310,7 +310,7 @@ importers:
         version: 10.6.2(postcss@8.5.34)
       axe-core:
         specifier: 'catalog:'
-        version: 4.12.0
+        version: 4.14.1
       jsdom:
         specifier: 'catalog:'
         version: 31.3.0
@@ -4176,6 +4176,10 @@ packages:
 
   axe-core@4.12.0:
     resolution: {integrity: sha512-FTavr/7Ba0IptwGOPxnQvdyW2tAsdLBMTBXz7rKH6xJ2skpyxpBxyHkDdBs4lf69yRqYpkqCdfhnwS8YULGOmg==}
+    engines: {node: '>=4'}
+
+  axe-core@4.14.1:
+    resolution: {integrity: sha512-FHfa+lmNjQZfJz1q8wKqIDwC6DExcHt/pkjNQb09a3NPjCKg2rhu5qb2S4r76ASyFNNtuFooJpZe37OgudVGtQ==}
     engines: {node: '>=4'}
 
   axios@1.22.0:
@@ -10146,6 +10150,8 @@ snapshots:
       possible-typed-array-names: 1.1.0
 
   axe-core@4.12.0: {}
+
+  axe-core@4.14.1: {}
 
   axios@1.22.0:
     dependencies:
