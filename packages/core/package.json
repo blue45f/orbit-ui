@@ -97,7 +97,7 @@
     "@storybook/react": "^11.0.7",
     "@storybook/react-vite": "^11.0.7",
     "@tailwindcss/cli": "^4.3.0",
-    "@tailwindcss/postcss": "^4.3.0",
+    "@tailwindcss/postcss": "^4.3.5",
     "@testing-library/dom": "catalog:",
     "@testing-library/jest-dom": "catalog:",
     "@testing-library/react": "catalog:",
