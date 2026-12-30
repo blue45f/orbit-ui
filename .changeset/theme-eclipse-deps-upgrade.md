@@ -1,5 +1,4 @@
 ---
-'@heejun-com/core': patch
 '@heejun-com/theme-eclipse': patch
 ---
 
