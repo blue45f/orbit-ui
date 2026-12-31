@@ -54,9 +54,17 @@ jobs:
       - name: Node.js 설정
         uses: actions/setup-node@v7
         with:
-          node-version: '22'
+          node-version: '24.22.1'
           cache: 'pnpm'
-          registry-url: 'https://registry.npmjs.org'
+          # Changesets handles token auth when configured; avoid an empty NODE_AUTH_TOKEN npmrc for OIDC.
+
+      - name: 릴리스 도구 버전 확인
+        run: |
+          node --version
+          npm --version
+          pnpm --version
+          expected_pnpm=$(node -p 'require("./package.json").packageManager.split("@").pop()')
+          test "$(pnpm --version)" = "$expected_pnpm"
 
       - name: 의존성 설치
         run: pnpm install --frozen-lockfile
