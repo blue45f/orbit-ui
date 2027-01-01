@@ -68,10 +68,10 @@ pnpm changeset          # 영향받는 패키지 선택 + bump(patch/minor/major
 ### 2.2 자동 흐름 (`release.yml`)
 
 1. `main`에서 **CI**가 성공하면 `workflow_run`으로 **릴리스** 워크플로가 트리거됩니다.
-2. `changesets/action@v1`이 미적용 changeset을 감지하면 **"chore: 버전 업데이트" PR**을 만듭니다
+2. `changesets/action@v2` (Changesets CLI v3)이 미적용 changeset을 감지하면 **"chore: 버전 업데이트" PR**을 만듭니다
    (각 package.json 버전 bump + CHANGELOG 갱신, `scripts/changelog-formatter.js` 포맷).
 3. 그 **버전 PR을 머지**하면 다시 CI→릴리스가 돌고, 이번엔 적용할 changeset이 없으므로
-   `publish: pnpm release`가 실행됩니다.
+   `publish-script: pnpm release`가 실행됩니다.
    - `pnpm release` = `pnpm build && changeset publish` → 변경된 `@heejun-com/*` 패키지를
      npm에 **public** 으로 publish.
 
